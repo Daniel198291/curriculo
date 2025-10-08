@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currículo - Daniel Brito</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(135deg, #000000 50%, #002b80 50%);
+        color: #fff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        flex-direction: column;
+      }
+
+      .curriculo {
+        width: 800px;
+        background: rgba(0, 0, 0, 0.8);
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+        display: flex;
+        flex-direction: row;
+      }
+
+      /* Coluna esquerda */
+      .esquerda {
+        background-color: #001b4d;
+        width: 35%;
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      .foto img {
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #00aaff;
+        margin-bottom: 15px;
+      }
+
+      .nome {
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #00aaff;
+      }
+
+      .idade,
+      .formacao {
+        font-size: 16px;
+        margin-bottom: 10px;
+      }
+
+      .formacao strong {
+        color: #00aaff;
+      }
+
+      /* Coluna direita */
+      .direita {
+        flex: 1;
+        padding: 30px;
+      }
+
+      h2 {
+        color: #00aaff;
+        border-bottom: 2px solid #00aaff;
+        margin-bottom: 15px;
+        padding-bottom: 5px;
+      }
+
+      p {
+        margin-bottom: 10px;
+        line-height: 1.5;
+      }
+
+      ul {
+        margin-left: 20px;
+        margin-bottom: 15px;
+      }
+
+      li {
+        margin-bottom: 5px;
+      }
+
+      /* Botão de download */
+      .botao {
+        margin-top: 30px;
+        background: #00aaff;
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+      }
+
+      .botao:hover {
+        background: #0088dd;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="curriculo" id="curriculo">
+      <div class="esquerda">
+        <div class="foto">
+          <img src="daniel.jpeg" alt="Foto de perfil" />
+        </div>
+        <div class="nome">Daniel Brito</div>
+        <div class="idade">Idade: 20 anos</div>
+        <div class="formacao">
+          <strong>Formado em:</strong> Análise e Desenvolvimento de Sistemas
+          (A.D.S)
+        </div>
+      </div>
+
+      <div class="direita">
+        <h2>Perfil</h2>
+        <p>
+          Profissional dedicado, comunicativo e criativo, com paixão por
+          tecnologia, programação e inovação. Busca aplicar seus conhecimentos
+          em Análise e Desenvolvimento de Sistemas no mercado de trabalho,
+          desenvolvendo soluções modernas e eficientes.
+        </p>
+
+        <h2>Habilidades</h2>
+        <ul>
+          <li>HTML, CSS e JavaScript</li>
+          <li>Trabalho em equipe</li>
+        </ul>
+
+        <h2>Experiência</h2>
+        <p>
+          <strong>Projetos Acadêmicos:</strong> Desenvolvimento de sistemas,
+          Desenvolvimento de Games
+        </p>
+
+        <h2>Contato</h2>
+        <p>Email: augustonarciso48@gmail.com</p>
+        <p>Telefone: (44) 99818-7830</p>
+      </div>
+    </div>
+  </body>
+</html>
